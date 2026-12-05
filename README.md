@@ -30,6 +30,8 @@ Bringing the minimalist aesthetic of Nothing OS to your Windows desktop with 36 
 > - Requires Rainmeter to function
 >
 > - Enable Hardware Acceleration in rainmeter menu for better perfomance
+>
+> - And mostly likely will not get further updates
 
 
 ## <img width="800" height="119" alt="fea" src="https://github.com/user-attachments/assets/e995a88b-596e-4131-893b-38433a579474" />
